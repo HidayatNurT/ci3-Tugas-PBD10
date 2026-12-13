@@ -1,0 +1,21 @@
+
+# File konfigurasi lokal
+/application/config/database.php
+
+# File cache dan log
+/application/cache/*
+!/application/cache/index.html
+/application/logs/*
+!/application/logs/index.html
+
+# File sistem operasi
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# File editor
+.vscode/
+
+# File sementara
+*.tmp
+*.log
